@@ -91,10 +91,13 @@ CI, the README. Read it and fix it; it is a short file, and yours. What goes in 
   Each is a row under **Checks** in the Run tab, with **Run checks** at the head to run them all in order and ▶
   on each to run that one; the row's mark says whether it passed, and one that failed offers *Send to agent*.
 - `[scripts.run.dev]`, a dev server or a watcher, on a port of the workspace's own in `OCTAVE_PORT`: a row
-  under **Run** in the Run tab, one per run the file names, with ▶ to start it and ■ to stop it (one at a
-  time in a workspace) and its `localhost` link while it runs. Under the rows, a line
-  says how the run stands — Running with its port, or Exited with its code — then what it prints, as it
-  prints it, and **Send to agent** puts that in the message box. With the panel folded, the run's state is at
+  under **Run** in the Run tab, one per run the file names, with ▶ to start it and ■ to stop it. A run
+  started says *Starting…* until its port answers, and then has a green dot and its `localhost` link; one
+  that listens on no port — a watcher, a worker — says so with `port = false` and is *Running* as it starts. Runs of different names go together — a front end and the api it calls —
+  each on its own port, and each is told the others' in `OCTAVE_PORT_<ID>`, the id in capitals:
+  `[scripts.run.api]` is at `http://localhost:$OCTAVE_PORT_API`. Where there are several, the line above
+  them says how many are going and starts or stops them all. A row pressed puts what that run printed in
+  the box under the rows, as it prints it, and the paper plane there puts it in the message box. With the panel folded, the run's state is at
   the end of the tabs.
 - `archive`, run just before a workspace is removed.
 
