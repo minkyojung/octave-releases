@@ -18,8 +18,9 @@ fine — the update goes in the next time you quit. **Help › What's New** says
 ## 2. Add a repository
 
 With no repository yet, Octave opens on a screen that adds one. **Open local repository** takes a repository
-you have on this Mac. **Clone from GitHub** lists yours to pick from — signed in with `gh`, private ones too —
-or takes any by owner/name or its address, and clones it into `~/octave/repos/`. Either way the repository is
+you have on this Mac. **Clone from GitHub** lists what you can clone to pick from — yours, your organizations' and those you
+collaborate on, signed in with `gh`, private ones too — or takes any by owner/name or its address, and clones
+it into `~/octave/repos/{owner}/{name}`. Either way the repository is
 added to your list and nothing else happens: no workspace is made or opened until you ask for one.
 
 A workspace is a folder and a branch of its own, made from the latest on the remote, under
